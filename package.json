@@ -1,0 +1,14 @@
+{
+  "name": "Enchanter",
+  "version": "1.0.0",
+  "description": "sjsjsjsjsjsjsjsjsjsj",
+  "main": "Enchanter.js",
+  "scripts": {
+    "start": "node Enchanter.js"
+  },
+  "author": "Qarvos",
+  "license": "ISC",
+  "dependencies": {
+    "telegraf": "^4.15.2"
+  }
+}
