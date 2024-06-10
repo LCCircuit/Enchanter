@@ -1,4 +1,5 @@
 const {Telegraf} = require('telegraf')
+const keep_alive = require('./keep_alive.js')
 
 bot = new Telegraf('6645474596:AAHBZZM6E7ES6O-OqMs8QBOB-XGI4vqNEt8')
 
