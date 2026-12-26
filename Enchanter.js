@@ -1,7 +1,7 @@
 const {Telegraf} = require('telegraf')
 const keep_alive = require('./keep_alive.js')
 
-bot = new Telegraf('5852107619:AAHL5RsIcS0AqHw6w8ucgQSKbqcSCb8_35E')
+bot = new Telegraf('API_TOKEN')
 
 bot.command('start', ctx => {
   bot.telegram.sendMessage(ctx.chat.id, `Hi ${ctx.from.first_name}!\nWelcome to the Minecraft Enchant Language Translator bot! With this bot you can translate any word to an Minecraft Enchant Language!\nWrite anything and wait until I translate it.`)
@@ -355,6 +355,6 @@ bot.on('inline_query', ctx => {
   })
 })
 
-console.log("Enchant bot works awesome:)")
+console.log("Enchant bot works:)")
 
 bot.launch()
